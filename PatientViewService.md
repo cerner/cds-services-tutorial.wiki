@@ -3,12 +3,13 @@
 > Goal: To display a card containing a message with the patient's first and last name, along with an absolute link to the CDS Hooks web page.
 
 See documentation on the EHR calling a CDS Service: [http://cds-hooks.org/#calling-a-cds-service](http://cds-hooks.org/#calling-a-cds-service)
+
 See documentation on the CDS Service response: [http://cds-hooks.org/#cds-service-response](http://cds-hooks.org/#cds-service-response)
 
-As we defined in our discovery endpoint, we have a CDS Service set up to listen for the `patient-hook` to be invoked. Once this hook
+As we defined in our discovery endpoint, we have a CDS Service set up to listen for the `patient-view` hook to be invoked. Once this hook
 is invoked, the EHR may decide to call upon our `patient-view-example` CDS Service to provide support. This call to our service must
 be from a `POST` HTTP request that contains a JSON `POST` body with various fields that give our service context information to proceed with
-decision support. An example request body might look like similar to this from the Sandbox:
+decision support. An example request body might look like similar to this from the sandbox:
 
 ```json
 {
@@ -79,8 +80,8 @@ const patientViewCard = {
         ]
       }
     ]
-  };
-  response.send(JSON.stringify(patientViewCard, null, 2));
+};
+response.send(JSON.stringify(patientViewCard, null, 2));
 ```
 
 On the first line above, we parse the request body to get the prefetch object, and access the FHIR resource via the prefetch key `requestedPatient`, which
