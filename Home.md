@@ -1,5 +1,5 @@
 # CDS Service Tutorial
-Clinical Decision Support (CDS) Hooks is a specification that would enable 3rd parties to
+Clinical Decision Support (CDS) Hooks is a specification that would enable a way for 3rd parties to
 integrate within a clinician's workflow and provide decision support on behalf of the EHR through
 a "hook"-based pattern. See more [here](http://cds-hooks.org/).
 
@@ -15,7 +15,7 @@ After completing this tutorial, you should be able to:
 Before we dive in, we can define a few terms that will be used commonly throughout this tutorial.
 
 `hook` - An action the clinician takes within the EHR, and when triggered, invokes 3rd party
- CDS Services.
+ CDS Services. The scenarios that trigger hooks are pre-defined by the CDS Hooks specification.
  
 `CDS Service` - A 3rd party service set up to observe EHR activity. Specifically, this service listens for a specific
 hook to be invoked by the clinician. When the hook is invoked, the EHR calls upon this service, and the
@@ -53,6 +53,7 @@ The following are necessary to work with this tutorial application:
 - [Git](https://git-scm.com/downloads) installed on your machine
 - A [Github](https://github.com/) account created
 - [Node.js](https://nodejs.org/en/download/current/) (min. v 8.4.0) installed on machine
+- Basic understanding of FHIR and SMART
 
 # Project Overview
 

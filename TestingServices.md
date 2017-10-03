@@ -12,10 +12,10 @@ Once these services are up and running, you can navigate to the following URL:
 ## Adding CDS Services
 
 On page load, you should encounter what looks like a patient chart. If you look at the header, you should see that the `Patient View` toggle 
-is highlighted, simulating invocation of the `patient-view` hook. Next you should navigate to the upper-right corner and click on a
-button that says "CDS Services" with a drop down menu.
+is highlighted, simulating invocation of the `patient-view` hook. 
 
-Click on "Add CDS Service" with the plus icon and a modal should appear requiring user input for the "Discovery Endpoint URL".
+Next you should navigate to the upper-right corner and click on a button that says "CDS Services" with a drop down menu. Click on 
+"Add CDS Service" with the plus icon and a modal should appear requiring user input for the "Discovery Endpoint URL".
 
 ![](http://g.recordit.co/B8mlwAE9fl.gif)
 
@@ -45,8 +45,10 @@ a suggestion, and another card from one of the default CDS Services for the sand
 
 Because we're prescribing Tylenol, our CDS Service will make sure to suggest the switch to Aspirin 81 MG Oral Tablets. In general, suggestions are 
 recommended to be styled as buttons, so you'll see the button that says "Switch to low-dose Aspirin" as a label. If you click on it, the EHR will "take"
-the suggestion and change the medication accordingly. Since the EHR is prescribing a medicine again, the CDS Services will be invoked, and this time,
-our service will see that the appropriate Aspirin is being prescribed, so we can send our basic textual card affirming the medication choice.
+the suggestion and change the medication accordingly. 
+
+Since the EHR is prescribing a medicine again, the CDS Services will be invoked, and this time, our service will see that the appropriate Aspirin is being 
+prescribed, so we can send our basic textual card affirming the medication choice.
 
 ## Notes about Sandbox
 
@@ -66,9 +68,9 @@ text box. After you change the FHIR server you must change the patient in contex
 You can also change the patient in context standalone by clicking "Change Patient". If the sandbox is using the default FHIR server by SMART Health IT, 
 then there is a sample list of patients you can select from, or input your own. 
 
-One last thing to note is that you can configure the CDS Service definitions by clicking on the dropdown "CDS Services" button on the header, then clicking 
+Another thing to note is that you can configure the CDS Service definitions by clicking on the dropdown "CDS Services" button on the header, then clicking 
 "Configure CDS Services" with the gear icon. A modal should appear with all the CDS Services configured for this sandbox. You can edit the JSON objects
 directly to change any of the properties on a CDS Service definition. Additionally, you can disable certain services, and delete them from the sandbox as well.
 
-CDS Services are stored on session storage once added to the sandbox, so if you reload the page, the services should still remain configured. You can choose the
+Lastly, CDS Services are stored on session storage once added to the sandbox, so if you reload the page, the services should still remain configured. You can choose the
 "CDS Services" dropdown button and click "Reset Configuration" to remove all newly added CDS Services from the sandbox, and they will be deleted off the session storage.
