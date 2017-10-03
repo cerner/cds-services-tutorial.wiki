@@ -1,5 +1,3 @@
-# Medication Prescribe Service
-
 > Goal: To display a card containing a suggestion to switch the medication prescription to Aspirin 81 MG Oral Tablets through text and the suggestions field. If
 the medication being prescribed is our recommended prescription, then affirm the clincian's choice via text.
 
