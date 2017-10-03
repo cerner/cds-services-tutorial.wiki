@@ -1,5 +1,3 @@
-# Discovery Endpoint
-
 See documentation: [http://cds-hooks.org/#discovery](http://cds-hooks.org/#discovery)
 
 The discovery endpoint of a CDS Service provider is like the gateway for the EHR to see what CDS Services are available
