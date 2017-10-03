@@ -1,5 +1,3 @@
-# Frequently Asked Questions
-
 Q: I already have Node.js on my machine, but I have an earlier version. How do I update this?
 
 There's a few different options for this, but the easiest way is to go to the Node.js [downloads page](https://nodejs.org/en/download/current/)
