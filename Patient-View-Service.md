@@ -1,5 +1,3 @@
-# Patient View Service
-
 > Goal: To display a card containing a message with the patient's first and last name, along with an absolute link to the CDS Hooks web page.
 
 See documentation on the EHR calling a CDS Service: [http://cds-hooks.org/#calling-a-cds-service](http://cds-hooks.org/#calling-a-cds-service)
