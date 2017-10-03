@@ -93,3 +93,6 @@ Here are a few questions to think about as it pertains to this specific CDS Serv
 - The EHR is not required or expected to prefetch whatever data a CDS Service needs. As a result, it may not return the prefetch key in the `POST`
 request body. What should the CDS Service do in this case?
 - What should the CDS Service do if the first OR last name is not included in the patient resource?
+- Notice that we included an `absolute` link to the service response body in our card. Not only can we provide links to other web pages, but
+we can also provide SMART app links as well. Instead of an `absolute` type, we indicate a `smart` type. In the `url` field, we can define the
+SMART launch url. The EHR will take care of appending the necessary parameters to run the SMART app when clicked on.
