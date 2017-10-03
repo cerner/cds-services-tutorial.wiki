@@ -1,5 +1,3 @@
-# Integration with CDS Hooks Sandbox
-
 Now that we have gone over the technical implementation of creating our CDS Services, we can begin to test them out on the
 Sandbox tool and see what using our CDS Services could look like from the prospective of the clinician using an EHR.
 
