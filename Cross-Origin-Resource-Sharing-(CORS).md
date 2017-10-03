@@ -1,5 +1,3 @@
-# Cross Origin Resource Sharing (CORS)
-
 In our application, we need to setup CORS so that we can control how browsers access resources on our server, as well as
 accessible HTTP response headers. It is a web security mechanism, and a requirement to be setup on the server if
 we want any web browser to access the CDS Services we set up. Since we are going to be testing with the CDS Hooks Sandbox web application,
