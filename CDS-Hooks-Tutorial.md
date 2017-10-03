@@ -1,4 +1,3 @@
-# CDS Service Tutorial
 Clinical Decision Support (CDS) Hooks is a specification that would enable a way for 3rd parties to
 integrate within a clinician's workflow and provide decision support on behalf of the EHR through
 a "hook"-based pattern. See more [here](http://cds-hooks.org/).
