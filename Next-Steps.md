@@ -1,5 +1,3 @@
-# Next Steps
-
 You finally have your own local CDS Services to stand up from a localhost server. You understand how to add CDS Services and
 know how to test them with the CDS Hooks Sandbox app. That is the bulk of the job right there as a service provider. But now,
 you can try and tackle the next steps for your CDS Services.
