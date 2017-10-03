@@ -54,12 +54,14 @@ The following are necessary to work with this tutorial application:
 - [Node.js](https://nodejs.org/en/download/current/) (min. v 8.4.0) installed on machine
 - Basic understanding of FHIR and SMART
 
+If you are having some trouble with installing/updating Node.js, see the [FAQ](Frequently-Asked-Questions.md).
+
 # Project Overview
 
 Let's go over some important files and tools in this project:
 
 `package.json` - Here is where the metadata for the project lives. This contains the dependencies required for this project
-as well as the scripts to use to run our application
+as well as the scripts used to run our application
 
 `index.js` - This is where our application logic lives. This file sets up app configuration and how to respond 
 to specific GET and POST requests to our CDS Service routes.
@@ -76,9 +78,8 @@ following steps:
 1. Login to your Github account and navigate to the [tutorial repository](https://github.com/cerner/cds-services-tutorial).
 2. Clone the repository down to your machine using the following steps:
    - In your command prompt or terminal, navigate to the folder you would like your local copy of the repository to live
-   - Once you're at the location in your file system, type `git clone https://github.com/cerner/cds-services-tutorial.git` to clone the
-   local copy of the repository to your machine. Now you should have access to edit and look at the files in this project on your own
-   machine.
+   - Once you're at the location in your file system, type the following command to clone the local copy of the repository to your machine:
+        > `git clone https://github.com/cerner/cds-services-tutorial.git`
    - Navigate inside the local `cds-service-tutorial` repository folder on your command prompt or terminal
 3. Once you're inside the project directory, type the command `npm install` to install all dependencies for the project
 

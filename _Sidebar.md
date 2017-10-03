@@ -1,20 +1,20 @@
 # Project Setup
-[[Home]]
+[1. [CDS-Hooks-Tutorial]]
 
 # Walkthrough
-[[Cross Origin Resource Sharing (CORS)]]
+[2. [Cross Origin Resource Sharing (CORS)]]
 
-[[Discovery Endpoint]]
+[3. [Discovery Endpoint]]
 
-[[Patient View Service]]
+[4. [Patient View Service]]
 
-[[Medication Prescribe Service]]
+[5. [Medication Prescribe Service]]
 
 # Try it Out
-[[Exercises]]
+[6. [Exercises]]
 
-[[Next Steps]]
+[7. [Next Steps]]
 
 # FAQ
 
-[[Frequently Asked Questions]]
+[8. [Frequently Asked Questions]]
