@@ -7,7 +7,7 @@ See documentation on the CDS Service response: [http://cds-hooks.org/#cds-servic
 As we defined in our discovery endpoint, we have a CDS Service set up to listen for the `patient-view` hook to be invoked. Once this hook
 is invoked, the EHR may decide to call upon our `patient-view-example` CDS Service to provide support. This call to our service must
 be from a `POST` HTTP request that contains a JSON `POST` body with various fields that give our service context information to proceed with
-decision support. An example request body might look like similar to this from the sandbox:
+decision support. An example request body might look similar to this:
 
 ```json
 {

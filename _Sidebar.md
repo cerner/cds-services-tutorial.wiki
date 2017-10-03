@@ -11,9 +11,11 @@
 5. [[Medication Prescribe Service]]
 
 # Try it Out
-6. [[Exercises]]
+6. [[Testing-Your-Services]]
 
-7. [[Next Steps]]
+7. [[Exercises]]
+
+8. [[Next Steps]]
 
 # FAQ
-8. [[Frequently Asked Questions]]
+9. [[Frequently Asked Questions]]

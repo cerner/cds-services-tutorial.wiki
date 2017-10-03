@@ -19,7 +19,7 @@ app.get('/cds-services', (request, response) => {
 ```
 
 Once again, we will use our `response` object to send a response back to the entity calling the endpoint defined here. 
-Ultimately, we want to send back an array of services we offer, but let's look at the services we will define here for this tutorial first.
+Ultimately, we want to send back an array of services we offer, so let's look at the services we will define here for this tutorial.
 
 ```javascript
 const patientViewExample = {

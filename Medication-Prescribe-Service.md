@@ -11,7 +11,7 @@ this service should also be invoked via a `POST` HTTP request with a request bod
 the `medication-prescribe-example` service does not request a prefetch from the EHR. Instead, this service will rely just on the `context` property
 in the request body that may contain a FHIR resource for the medication being prescribed.
 
-An example request body might look similar to this format from the sandbox:
+An example request body might look similar to this format:
 
 ```json
 {
@@ -144,5 +144,4 @@ We can take this resource copy and put it in the `suggestions` field accordingly
 And similar to how we included a link in the `links` field of the card response, we can put the URL to the CDS Hooks spec in the `source` field of the card. Finally, 
 we can try making this suggestion of higher priority than our previous cards since we are suggesting a medication change, so let's change the indicator to `warning` and return this card.
 
-Once this function returns the appropriate card back to the main `POST` body for this service, we can return the response in JSON format to the EHR, or in our case,
-the CDS Hooks Sandbox to render.
+Once this function returns the appropriate card back to the main `POST` body for this service, we can return the response in JSON format to the EHR.
