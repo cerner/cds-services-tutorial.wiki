@@ -29,12 +29,14 @@ add/remove/update FHIR resources (mostly pertaining to the patient), or even lin
 
 `medication-prescribe` - A spec-defined hook where a clinician authors a new prescription
 
+`sandbox` - The CDS Hooks Sandbox web application that acts as a mock EHR. With this tool, you can simulate opening a patient's chart and prescribing
+a medication with a patient in context. Additionally, you can configure your own CDS Services to test functionality as if being invoked
+by a real EHR system. You can reach the sandbox at [http://sandbox.cds-hooks.org](http://sandbox.cds-hooks.org).
+
 # Goal
 
 Our goal of this tutorial is to set up two services that respond to the `patient-view` and `medication-prescribe`
-hook respectively through a server-side application. We will test these services using the [CDS Hooks Sandbox](http://sandbox.cds-hooks.org), 
-which acts as a mock EHR in the browser. In the sandbox, we can emulate the action of opening a patient's chart, as well as prescribing a medication 
-for a patient. Let's define the scenarios for each service, and what our services should do.
+hook respectively through a server-side application. We will test these services using the CDS Hooks Sandbox. Let's define the scenarios for each service, and what our services should do.
 
 `patient-view-example`: Invoked by the `patient-view` hook, this service should simply prefetch the Patient FHIR resource for the patient in context of the EHR and
  display a message on a card with the patient's first and last name. Additionally, this service will add a link on the card
