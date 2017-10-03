@@ -58,14 +58,6 @@ Another functionality to note is the CDS Service Exchange on the right side of t
 you can toggle the request and response panels to see what goes in the `POST` body request to the CDS Service, and what the body of the response from the CDS Service
 looks like. You can use this to verify the JSON your CDS Service sends back to the EHR (or sandbox) is what you expect.
 
-Other things you can play around with is changing the FHIR server. Currently, the CDS Hooks Sandbox only supports "open" FHIR server integration (no security) in the standalone web application. 
-By default, the sandbox uses the SMART Health IT open FHIR server (https://sb-fhir-dstu2.smarthealthit.org/api/smartdstu2/open). You can change it to use 
-a FHIR server from Cerner by clicking "Change FHIR Server" in the header and typing `https://fhir-open.sandboxcerner.com/dstu2/0b8a0111-e8e6-4c26-a91c-5069cbc6b1ca` in the
-text box. After you change the FHIR server you must change the patient in context, so try using patient ID `4342012` for the patient, Timmy Smart.
-
-You can also change the patient in context standalone by clicking "Change Patient". If the sandbox is using the default FHIR server by SMART Health IT, 
-then there is a sample list of patients you can select from, or input your own. 
-
 Another thing to note is that you can configure the CDS Service definitions by clicking on the dropdown "CDS Services" button on the header, then clicking 
 "Configure CDS Services" with the gear icon. A modal should appear with all the CDS Services configured for this sandbox. You can edit the JSON objects
 directly to change any of the properties on a CDS Service definition. Additionally, you can disable certain services, and delete them from the sandbox as well.
