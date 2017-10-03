@@ -1,5 +1,5 @@
 # Project Setup
-1. [[CDS-Hooks-Tutorial]]
+1. [[Home]]
 
 # Walkthrough
 2. [[Cross Origin Resource Sharing (CORS)]]
