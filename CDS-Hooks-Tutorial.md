@@ -14,7 +14,7 @@ After completing this tutorial, you should be able to:
 Before we dive in, we can define a few terms that will be used commonly throughout this tutorial.
 
 `hook` - An action the clinician takes within the EHR, and when triggered, invokes 3rd party
- CDS Services. The scenarios that trigger hooks are pre-defined by the CDS Hooks specification.
+ CDS Services.
  
 `CDS Service` - A 3rd party service set up to observe EHR activity. Specifically, this service listens for a specific
 hook to be invoked by the clinician. When the hook is invoked, the EHR calls upon this service, and the
