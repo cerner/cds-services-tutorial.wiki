@@ -1,5 +1,3 @@
-# Your Turn
-
 Now that we know how to setup CDS Services in the discovery endpoint, and have seen how to add `POST` routes to our own CDS
 Services, you can try a few different exercises to either edit or add CDS Services.
 
