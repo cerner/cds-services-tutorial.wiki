@@ -28,3 +28,5 @@ The important headers to set and note are the following:
 - `Access-Control-Allow-Methods` - for now, the only HTTP request methods that should hit our services are GET, POST, and OPTIONS
 - `Access-Control-Allow-Headers` - the Sandbox sends an Authorization header with each CDS service call it makes, so we
 must ensure that our server can take requests from entities that have this header in their CDS Service request.
+
+Next step: [Discovery Endpoint](Discovery-Endpoint)
