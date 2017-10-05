@@ -11,8 +11,7 @@ After completing this tutorial, you should be able to:
 # Define Terms
 Before we dive in, we can define a few terms that will be used commonly throughout this tutorial.
 
-`hook` - An action the clinician takes within the EHR, and when triggered, invokes 3rd party
- CDS Services.
+`hook` - An event triggered by the EHR as part of the clinicians workflow. The EHR will invoke 3rd party CDS services registered to this event.
  
 `CDS Service` - A 3rd party service set up to observe EHR activity. Specifically, this service listens for a specific
 hook to be invoked by the clinician. When the hook is invoked, the EHR calls upon this service, and the
@@ -50,7 +49,6 @@ The following are necessary to work with this tutorial application:
 - [Git](https://git-scm.com/downloads) installed on your machine
 - A [Github](https://github.com/) account created
 - [Node.js](https://nodejs.org/en/download/current/) (min. v 8.4.0) installed on machine
-- Basic understanding of FHIR and SMART
 
 If you are having some trouble with installing/updating Node.js, see the [FAQ](Frequently-Asked-Questions.md).
 
@@ -59,7 +57,7 @@ If you are having some trouble with installing/updating Node.js, see the [FAQ](F
 Let's go over some important files and tools in this project:
 
 `package.json` - Here is where the metadata for the project lives. This contains the dependencies required for this project
-as well as the scripts used to run our application
+as well as the scripts used to run our application. See more [here](https://docs.npmjs.com/files/package.json).
 
 `index.js` - This is where our application logic lives. This file sets up app configuration and how to respond 
 to specific GET and POST requests to our CDS Service routes.
