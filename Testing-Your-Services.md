@@ -64,3 +64,6 @@ directly to change any of the properties on a CDS Service definition. Additional
 
 Lastly, CDS Services are stored on session storage once added to the sandbox, so if you reload the page, the services should still remain configured. You can choose the
 "CDS Services" dropdown button and click "Reset Configuration" to remove all newly added CDS Services from the sandbox, and they will be deleted off the session storage.
+
+Next step: [Exercises](Exercises)
+
