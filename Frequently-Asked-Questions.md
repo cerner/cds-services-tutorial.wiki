@@ -2,7 +2,7 @@
 
 There's a few different options for this, but the easiest way is to go to the Node.js [downloads page](https://nodejs.org/en/download/current/)
 and use the Installers (.msi for Windows or .pkg for Macintosh). Click on the icon that best matches your machine, and the installer will update
-and replace your old versions of Node and npm. You can verify the version 
+and replace your old versions of Node and npm. You can verify the version by typing `node -v` in your command prompt/terminal.
 
 ### Q: I downloaded Node on my machine, but cannot run the `npm install` command inside my project directory
 
