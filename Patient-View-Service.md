@@ -96,3 +96,6 @@ request body. What should the CDS Service do in this case?
 - Notice that we included an `absolute` link to the service response body in our card. Not only can we provide links to other web pages, but
 we can also provide SMART app links as well. Instead of an `absolute` type, we indicate a `smart` type. In the `url` field, we can define the
 SMART launch url. The EHR will take care of appending the necessary parameters to run the SMART app when clicked on.
+
+Next steps: [Medication Prescribe Service](Medication-Prescribe-Service)
+
