@@ -18,7 +18,7 @@ See the [CDS Service Response](http://cds-hooks.org/#cds-service-response) secti
 
 Once you have modified the service response to include the SMART app links, try launching it in the sandbox.
 
-## Extra challenge
+## Exercise 3
 Create another CDS Service in `index.js` for the `patient-view` hook that returns a card with a `warning` indicator only if the patient has 
 Benign essential hypertension (SNOMED code: 1201005), with text displaying the specific condition the patient has. 
 
