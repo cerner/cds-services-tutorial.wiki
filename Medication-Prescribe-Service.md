@@ -145,3 +145,5 @@ And similar to how we included a link in the `links` field of the card response,
 we can try making this suggestion of higher priority than our previous cards since we are suggesting a medication change, so let's change the indicator to `warning` and return this card.
 
 Once this function returns the appropriate card back to the main `POST` body for this service, we can return the response in JSON format to the EHR.
+
+Next step: [Testing Your Services](Testing-Your-Services)
