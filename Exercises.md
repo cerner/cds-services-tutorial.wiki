@@ -8,6 +8,8 @@ so you don't need to restart the server every time you want to update the Expres
 Include the birth date in the `patient-view-example` CDS Service response in the `detail` attribute of the `card`. See it render on the 
 CDS Hooks Sandbox.
 
+Hint: See how the `detail` attribute is included in a card [here](http://cds-hooks.org/#cds-service-response)
+
 ## Exercise 2
 Add a SMART app link to the response of either CDS Service we have already created. You can add your own SMART app if you have one,
 or you can use this launch URL for the Cerner SMART Tutorial App.
