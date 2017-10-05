@@ -49,6 +49,7 @@ The following are necessary to work with this tutorial application:
 - [Git](https://git-scm.com/downloads) installed on your machine
 - A [Github](https://github.com/) account created
 - [Node.js](https://nodejs.org/en/download/current/) (min. v 8.4.0) installed on machine
+  - To make sure it's ready to use, open your command prompt or terminal console and type the command `node -v` which should respond with the Node.js version installed on the machine
 
 If you are having some trouble with installing/updating Node.js, see the [FAQ](Frequently-Asked-Questions).
 
