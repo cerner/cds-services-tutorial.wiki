@@ -10,3 +10,6 @@ you have all the data you need to proceed. Otherwise, your service should gracef
 links below to see discussions and contribute or ask questions.
    - [Concerns and Issues](https://github.com/cds-hooks/docs/issues)
    - [Google group](//groups.google.com/forum/#!forum/cds-hooks)
+
+
+Additional: See [Frequently Asked Questions](Frequently-Asked-Questions)
