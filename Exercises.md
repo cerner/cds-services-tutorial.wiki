@@ -11,7 +11,7 @@ CDS Hooks Sandbox.
 Hint: See how the `detail` attribute is included in a card [here](http://cds-hooks.org/#cds-service-response)
 
 ## Exercise 2
-Add a SMART app link to the response of either CDS Service we have already created. You can add your own SMART app if you have one,
+Add a SMART app link to the response of either CDS Service we have already created. You can add your own SMART app launch URL if you have one,
 or you can use this launch URL for the Cerner [SMART on FHIR Tutorial App](https://github.com/cerner/smart-on-fhir-tutorial).
 
 > [http://engineering.cerner.com/smart-on-fhir-tutorial/example-smart-app/launch.html](http://engineering.cerner.com/smart-on-fhir-tutorial/example-smart-app/launch.html)
