@@ -57,7 +57,7 @@ If you are having some trouble with installing/updating Node.js, see the [FAQ](F
 Let's go over some important files and tools in this project:
 
 `package.json` - Here is where the metadata for the project lives. This contains the dependencies required for this project
-as well as the scripts used to run our application. See more [here](https://docs.npmjs.com/files/package.json).
+as well as the scripts used to run our application. You can read more about this file [here](https://docs.npmjs.com/files/package.json).
 
 `index.js` - This is where our application logic lives. This file sets up app configuration and how to respond 
 to specific GET and POST requests to our CDS Service routes.
