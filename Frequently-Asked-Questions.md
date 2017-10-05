@@ -1,10 +1,10 @@
-Q: I already have Node.js on my machine, but I have an earlier version. How do I update this?
+## Q: I already have Node.js on my machine, but I have an earlier version. How do I update this?
 
 There's a few different options for this, but the easiest way is to go to the Node.js [downloads page](https://nodejs.org/en/download/current/)
 and use the Installers (.msi for Windows or .pkg for Macintosh). Click on the icon that best matches your machine, and the installer will update
 and replace your old versions of Node and npm. You can verify the version 
 
-Q: I downloaded Node on my machine, but cannot run the `npm install` command inside my project directory
+## Q: I downloaded Node on my machine, but cannot run the `npm install` command inside my project directory
 
 You may need to restart your computer to allow the `PATH` variable change to take effect. Once you restart, open your command prompt or 
 terminal and type the command `node -v` and the output should display the version of Node.js you have installed on your machine, indicating
