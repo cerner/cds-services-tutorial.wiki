@@ -50,7 +50,7 @@ The following are necessary to work with this tutorial application:
 - A [Github](https://github.com/) account created
 - [Node.js](https://nodejs.org/en/download/current/) (min. v 8.4.0) installed on machine
 
-If you are having some trouble with installing/updating Node.js, see the [FAQ](Frequently-Asked-Questions.md).
+If you are having some trouble with installing/updating Node.js, see the [FAQ](Frequently-Asked-Questions).
 
 # Project Overview
 
