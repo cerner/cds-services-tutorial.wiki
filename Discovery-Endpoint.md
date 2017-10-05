@@ -64,3 +64,5 @@ const discoveryEndpointServices = {
 };
 response.send(JSON.stringify(discoveryEndpointServices, null, 2));
 ```
+
+Next step: [Patient View Service](Patient-View-Service)
