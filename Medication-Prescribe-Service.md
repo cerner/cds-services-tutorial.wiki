@@ -57,7 +57,7 @@ app.post('/cds-services/medication-prescribe-example', (request, response) => {
 ```
 
 Again, we define in our application a `POST` route to the `medication-prescribe-example` CDS Service endpoint. And we will use the `request` object
-to parse the body of incoming `POST` requests. Now let's start on the logic to return our cards inside that function block.
+to parse the body of incoming `POST` requests. Now let's look at the logic to return our cards inside that function block.
 
 ```javascript
 const context = request.body.context[0];
@@ -142,7 +142,7 @@ We have now created a copy of a `MedicationOrder` resource that we ideally want 
 
 We can take this resource copy and put it in the `suggestions` field accordingly to match the CDS Hooks spec (see documentation above for CDS Service Response).
 And similar to how we included a link in the `links` field of the card response, we can put the URL to the CDS Hooks spec in the `source` field of the card. Finally, 
-we can try making this suggestion of higher priority than our previous cards since we are suggesting a medication change, so let's change the indicator to `warning` and return this card.
+we should indicate this suggestion is of higher priority than our previous cards since we are suggesting a medication change, so the indicator field should be set to `warning`, and now we can return this card.
 
 Once this function returns the appropriate card back to the main `POST` body for this service, we can return the response in JSON format to the EHR.
 
