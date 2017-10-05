@@ -121,3 +121,5 @@ We can define this at the bottom of the application.
 ...
 app.listen(3000);
 ```
+
+Next step: [Cross Origin Resource Sharing (CORS)](Cross-Origin-Resource-Sharing-(CORS))
