@@ -23,3 +23,5 @@ Create another CDS Service in `index.js` for the `patient-view` hook that return
 Benign essential hypertension (SNOMED code: 1201005), with text displaying the specific condition the patient has. 
 
 To test this functionality, you can use the default patient for the sandbox.
+
+Next step: [Next Steps](Next-Steps)
