@@ -21,9 +21,11 @@ See the [CDS Service Response](http://cds-hooks.org/#cds-service-response) secti
 Once you have modified the service response to include the SMART app links, try launching it in the sandbox.
 
 ## Exercise 3
-Create another CDS Service in `index.js` for the `patient-view` hook that returns a card with a `warning` indicator only if the patient has 
-Benign essential hypertension (SNOMED code: 1201005), with text displaying the specific condition the patient has. 
+Create another CDS Service in `index.js` for the `patient-view` hook that only returns a card with a `warning` indicator if the patient has a condition of
+hypertension with the specific SNOMED code, `1201005`. The `summary` property of the card should display the specific condition the patient has. 
 
 To test this functionality, you can use the default patient for the sandbox.
+
+Hint: Use the `Condition` FHIR resource to grab conditions of the patient. Make sure to check that the `system` property in the `code` part of the Condition resource has the value of `http://snomed.info/sct`.
 
 Next step: [Next Steps](Next-Steps)
