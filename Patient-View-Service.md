@@ -62,6 +62,7 @@ the data from the `POST` body will be in the `request` object, which we can pars
 a JSON object similar to that above. Now we can start on the logic inside this block of code to send a response back to the EHR.
 
 ```javascript
+// This is where we construct the body of the service response
 const patientResource = request.body.prefetch.requestedPatient.resource;
 const patientViewCard = {
     cards: [
