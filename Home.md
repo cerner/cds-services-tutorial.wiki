@@ -90,7 +90,7 @@ http://localhost:3000
 # How it Works
 
 Let's look at how this application starts up. Begin by looking inside the project directory at the `index.js` 
-file, which is where all the host code for our Express application lives.
+file, which is where all the host code for our Express application lives. You can open this file up with any text editor of your choice.
 
 ```javascript
 const express = require('express');
