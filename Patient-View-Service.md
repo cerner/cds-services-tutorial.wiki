@@ -11,7 +11,7 @@ decision support. An example request body might look similar to this:
 
 ```javascript
 {
-  "hookInstance" : "abc123",
+  "hookInstance" : "88f0dc37-e374-4bbd-8927-124b287ca092",
   "fhirServer" : "https://sb-fhir-dstu2.smarthealthit.org/api/smartdstu2/open",
   "hook" : "patient-view",
   "redirect" : "http://hooks2.smarthealthit.org/service-done.html",
@@ -57,9 +57,7 @@ of the patient, we should be able to parse this request body for the name, and c
   });
 ```
 
-Here, we define the method that allows `POST` HTTP requests to our `/cds-services/patient-view-example` endpoint. The key to getting
-the data from the `POST` body will be in the `request` object, which we can parse simply by using `request.body`. At this point, we will be able to get
-a JSON object similar to that above. Now we can start on the logic inside this block of code to send a response back to the EHR.
+Here, we define the method that allows `POST` HTTP requests to our `/cds-services/patient-view-example` endpoint. The key to getting the data from the `POST` body will be in the `request` object, which we can parse simply by using `request.body`. At this point, we will be able to get a JSON object similar to that above. Now we can start on the logic inside this block of code to send a response back to the EHR.
 
 ```javascript
 // This is where we construct the body of the service response
@@ -83,10 +81,7 @@ const patientViewCard = {
 response.send(JSON.stringify(patientViewCard, null, 2));
 ```
 
-On the first line above, we parse the request body to get the prefetch object, and access the FHIR resource via the prefetch key `requestedPatient`, which
-we defined in our service definition in the discovery endpoint of our application. Once we store this in a variable, we can construct our card according to 
-the spec (see CDS Service response documentation at the top of the section). And just like our discovery endpoint, we must send back a response in JSON format. 
-In the last line, we send the JSON object with our array of cards in the response. As a default, this response will have a HTTP `200` status code.
+On the first line above, we parse the request body to get the prefetch object, and access the FHIR resource via the prefetch key `requestedPatient`, which we defined in our service definition in the discovery endpoint of our application. Once we store this in a variable, we can construct our card according to the spec (see CDS Service response documentation at the top of the section). And just like our discovery endpoint, we must send back a response in JSON format. In the last line, we send the JSON object with our array of cards in the response. As a default, this response will have a HTTP `200` status code.
 
 ## Other Considerations
 
