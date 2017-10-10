@@ -11,7 +11,7 @@
 5. [[Medication Prescribe Service]]
 
 # Try it Out
-6. [[Testing-Your-Services]]
+6. [[Testing Your Services]]
 
 7. [[Exercises]]
 
