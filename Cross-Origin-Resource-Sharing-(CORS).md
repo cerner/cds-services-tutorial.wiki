@@ -29,4 +29,10 @@ The important headers to set and note are the following:
 - `Access-Control-Allow-Headers` - the Sandbox sends an Authorization header with each CDS service call it makes, so we
 must ensure that our server can take requests from entities that have this header in their CDS Service request.
 
+When you are building your CDS Service for production, you'll want to carefully consider how you implement CORS as the configuration for this tutorial is trivial and likely too permissive for production use. A CORS configuration that meets your security policy and is within your risk tolerance is outside of the scope of this tutorial. There are many resources online that can help you understand CORS and determine how to configure it to fit your needs:
+
+- [Wikipedia CORS article](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing)
+- [Enable CORS](https://enable-cors.org/)
+- [Mozilla's CORS documentation](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS)
+
 Next step: [Discovery Endpoint](Discovery-Endpoint)
