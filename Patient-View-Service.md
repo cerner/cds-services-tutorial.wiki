@@ -9,7 +9,7 @@ is invoked, the EHR may decide to call upon our `patient-view-example` CDS Servi
 be from a `POST` HTTP request that contains a JSON `POST` body with various fields that give our service context information to proceed with
 decision support. An example request body might look similar to this:
 
-```json
+```javascript
 {
   "hookInstance" : "abc123",
   "fhirServer" : "https://sb-fhir-dstu2.smarthealthit.org/api/smartdstu2/open",
@@ -39,7 +39,7 @@ decision support. An example request body might look similar to this:
           }
         ],
         "birthDate" : "1925-12-23",
-        {...snipped for brevity...}
+        // {...snipped for brevity...}
       }
     }
   }
