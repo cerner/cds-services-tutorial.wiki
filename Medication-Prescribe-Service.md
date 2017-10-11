@@ -13,7 +13,7 @@ in the request body that may contain a FHIR resource for the medication being pr
 
 An example request body might look similar to this format:
 
-```json
+```javascript
 {
   "hookInstance" : "abc234",
   "fhirServer" : "https://sb-fhir-dstu2.smarthealthit.org/api/smartdstu2/open",
@@ -39,7 +39,7 @@ An example request body might look similar to this format:
           }
         ]
       },
-      {...snipped for brevity...}
+      // {...snipped for brevity...}
     }
   ],
   "prefetch": {}
