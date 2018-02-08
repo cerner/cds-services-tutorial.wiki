@@ -34,7 +34,7 @@ Try clicking on the `Rx View` toggle on the header to switch to the med prescrib
 You'll see that there are no cards appearing at first. Recall that the `medication-prescribe` hook only gets invoked on a provider authoring a 
 medication. So let's try and do that. 
 
-Under the Medication field, type "Tylenol", and choose the first option. Then under the sub-categories, choose the first option, "Acetaminophen 90 MG [Tylenol]".
+Under the Medication field, type "Tylenol", and choose the first option. Then under the sub-categories, choose the first option, "Acetaminophen 80 MG [Tylenol]".
 
 ![](http://g.recordit.co/FAjvaz1MNz.gif)
 
