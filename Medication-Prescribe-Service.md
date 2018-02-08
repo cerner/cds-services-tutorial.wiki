@@ -1,9 +1,9 @@
 > Goal: To display a card containing a suggestion to switch the medication prescription to Aspirin 81 MG Oral Tablets through text and the suggestions field. If
 the medication being prescribed is our recommended prescription, then affirm the clincian's choice via text.
 
-See documentation on the EHR calling a CDS Service: [http://cds-hooks.org/#calling-a-cds-service](http://cds-hooks.org/#calling-a-cds-service)
+See documentation on the EHR calling a CDS Service: [http://cds-hooks.org/specification/1.0/#calling-a-cds-service](http://cds-hooks.org/specification/1.0/#calling-a-cds-service)
 
-See documentation on the CDS Service response: [http://cds-hooks.org/#cds-service-response](http://cds-hooks.org/#cds-service-response)
+See documentation on the CDS Service response: [http://cds-hooks.org/specification/1.0/#cds-service-response](http://cds-hooks.org/specification/1.0/#cds-service-response)
 
 As we defined in our discovery endpoint, we have a CDS Service set up to listen for the `medication-prescribe` hook to be invoked. Once this hook
 is invoked, the EHR may decide to call upon our `medication-prescribe-example` CDS Service to provide support. Similar to the `patient-view-example` service,
@@ -20,33 +20,35 @@ An example request body might look similar to this format:
   "hook" : "medication-prescribe",
   "redirect" : "http://hooks2.smarthealthit.org/service-done.html",
   "user" : "Practitioner/example",
-  "patient": "Patient-1",
-  "context" : [
-    {
-      "resourceType": "MedicationOrder",
-      "dateWritten": "2017-10-02",
-      "status": "draft",
-      "patient": {
-        "reference": "Patient/SMART-1288992"
-      },            
-      "medicationCodeableConcept": {
-        "text": "Acetaminophen 80 MG Chewable Tablet [Tylenol]",
-        "coding": [
-          {
-            "display": "Acetaminophen 80 MG Chewable Tablet [Tylenol]",
-            "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
-            "code": "731370"
-          }
-        ]
-      },
-      // {...snipped for brevity...}
-    }
-  ],
+  "context" : {
+    "patientId": "Patient-1",
+    "medications": [
+      {
+        "resourceType": "MedicationOrder",
+        "dateWritten": "2017-10-02",
+        "status": "draft",
+        "patient": {
+          "reference": "Patient/SMART-1288992"
+        },            
+        "medicationCodeableConcept": {
+          "text": "Acetaminophen 80 MG Chewable Tablet [Tylenol]",
+          "coding": [
+            {
+              "display": "Acetaminophen 80 MG Chewable Tablet [Tylenol]",
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "731370"
+            }
+          ]
+        },
+        // {...snipped for brevity...}
+      }
+    ]
+  },
   "prefetch": {}
 }
 ```
 
-In the example request body above, notice that the context of the medication being prescribed by the clinician is in the `context` property in the form of a `MedicationOrder` resource.
+In the example request body above, notice that the context of the medication being prescribed by the clinician is in the `context` property in the form of a `MedicationOrder` resource, inside the `medications` array.
 Once we have this FHIR resource, we can parse it to check if the clinician is prescribing our suggested medication. But
 first, let's define our route to this CDS Service.
 
@@ -60,7 +62,7 @@ Again, we define in our application a `POST` route to the `medication-prescribe-
 to parse the body of incoming `POST` requests. Now let's look at the logic to return our cards inside that function block.
 
 ```javascript
-const context = request.body.context[0];
+const context = request.body.context.medications[0];
 
 if (context.medicationCodeableConcept) {
   const responseCard = createMedicationResponseCard(context);
@@ -122,7 +124,7 @@ function createMedicationResponseCard(context) {
           ],
           source: {
             label: 'Learn more about Suggestions',
-            url: 'http://cds-hooks.org/#cds-service-response'
+            url: 'http://cds-hooks.org/specification/1.0/#cds-service-response'
           }
         }
       ]
