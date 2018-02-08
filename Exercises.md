@@ -8,7 +8,7 @@ so you don't need to restart the server every time you want to update the Expres
 Include the birth date in the `patient-view-example` CDS Service response in the `detail` attribute of the `card`. See it render on the 
 CDS Hooks Sandbox.
 
-Hint: See how the `detail` attribute is included in a card [here](http://cds-hooks.org/#cds-service-response)
+Hint: See how the `detail` attribute is included in a card [here](http://cds-hooks.org/specification/1.0/#cds-service-response)
 
 ## Exercise 2
 Add a SMART app link to the response of either CDS Service we have already created. You can add your own SMART app launch URL if you have one,
@@ -16,7 +16,7 @@ or you can use this launch URL for the Cerner [SMART on FHIR Tutorial App](https
 
 > [http://engineering.cerner.com/smart-on-fhir-tutorial/example-smart-app/launch.html](http://engineering.cerner.com/smart-on-fhir-tutorial/example-smart-app/launch.html)
 
-See the [CDS Service Response](http://cds-hooks.org/#cds-service-response) section of the CDS Hooks documentation for a refresher on how to add links to cards.
+See the [CDS Service Response](http://cds-hooks.org/specification/1.0/#cds-service-response) section of the CDS Hooks documentation for a refresher on how to add links to cards.
 
 Once you have modified the service response to include the SMART app links, try launching it in the sandbox.
 
