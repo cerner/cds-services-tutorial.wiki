@@ -18,7 +18,7 @@ running.
 
 ### Q: We test services against `patient-view` and the `medication-prescribe` hook. Are there any other hooks available?
 
-Certainly! You can see the current list of common use case hooks in the spec [here](http://cds-hooks.org/#hook-catalog). Additionally, anyone
+Certainly! You can see the current list of common use case hooks in the spec [here](http://cds-hooks.org/hooks/). Additionally, anyone
 can define a new hook to address other use cases. You can add your hook on the [proposed hooks](https://github.com/cds-hooks/docs/wiki/Proposed-Hooks) 
 page of the CDS Hooks docs wiki. Unfortunately, the CDS Hooks Sandbox only supports testing against the `patient-view` and `medication-prescribe` hooks.
 This may change in the future.
