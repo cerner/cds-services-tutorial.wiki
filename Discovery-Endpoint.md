@@ -1,4 +1,4 @@
-See documentation: [http://cds-hooks.org/#discovery](http://cds-hooks.org/#discovery)
+See documentation: [http://cds-hooks.org/specification/1.0/#discovery](http://cds-hooks.org/specification/1.0/#discovery)
 
 The discovery endpoint of a CDS Service provider is like the gateway for the EHR to see what CDS Services are available
 and to see the metadata of each service. It is a well-known endpoint to the EHR, such that the provider's discovery URL ends at 
@@ -38,7 +38,7 @@ a service in the discovery endpoint in the spec (see link at the top of this sec
 gets invoked on the `patient-view` hook, and has a prefetch request for the EHR. Here, we want to grab the `Patient` FHIR resource from the
 EHR, where the EHR fills in the blank for the patient ID of that resource.
 
-For more on Prefetch, [see here](http://cds-hooks.org/#prefetch).
+For more on Prefetch, [see here](http://cds-hooks.org/specification/1.0/#providing-fhir-resources-to-a-cds-service).
 
 Let's look at another service we want to define in our discovery endpoint.
 
