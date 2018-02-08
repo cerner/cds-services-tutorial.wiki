@@ -1,8 +1,8 @@
 > Goal: To display a card containing a message with the patient's first and last name, along with an absolute link to the CDS Hooks web page.
 
-See documentation on the EHR calling a CDS Service: [http://cds-hooks.org/#calling-a-cds-service](http://cds-hooks.org/#calling-a-cds-service)
+See documentation on the EHR calling a CDS Service: [http://cds-hooks.org/specification/1.0/#calling-a-cds-service](http://cds-hooks.org/specification/1.0/#calling-a-cds-service)
 
-See documentation on the CDS Service response: [http://cds-hooks.org/#cds-service-response](http://cds-hooks.org/#cds-service-response)
+See documentation on the CDS Service response: [http://cds-hooks.org/specification/1.0/#cds-service-response](http://cds-hooks.org/specification/1.0/#cds-service-response)
 
 As we defined in our discovery endpoint, we have a CDS Service set up to listen for the `patient-view` hook to be invoked. Once this hook
 is invoked, the EHR may decide to call upon our `patient-view-example` CDS Service to provide support. This call to our service must
@@ -16,9 +16,9 @@ decision support. An example request body might look similar to this:
   "hook" : "patient-view",
   "redirect" : "http://hooks2.smarthealthit.org/service-done.html",
   "user" : "Practitioner/example",
-  "context" : [],
-  "patient" : "Patient-1",
+  "context" : {},
   "prefetch" : {
+    "patientId" : "Patient-1",
     "requestedPatient" : {
       "response" : {
         "status" : "200 OK"
