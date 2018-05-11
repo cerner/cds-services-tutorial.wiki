@@ -28,7 +28,7 @@ const patientViewExample = {
   title: 'Example patient-view CDS Service',
   description: 'Displays the name and gender of the patient',
   prefetch: {
-    requestedPatient: 'Patient/{{Patient.id}}'
+    requestedPatient: 'Patient/{{context.patientId}}'
   }
 };
 ```  
