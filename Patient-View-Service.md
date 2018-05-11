@@ -16,9 +16,10 @@ decision support. An example request body might look similar to this:
   "hook" : "patient-view",
   "redirect" : "http://hooks2.smarthealthit.org/service-done.html",
   "user" : "Practitioner/example",
-  "context" : {},
-  "prefetch" : {
+  "context" : {
     "patientId" : "Patient-1",
+  },
+  "prefetch" : {
     "requestedPatient" : {
       "response" : {
         "status" : "200 OK"
