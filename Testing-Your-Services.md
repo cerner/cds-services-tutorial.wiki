@@ -2,7 +2,7 @@ Now that we have gone over the technical implementation of creating our CDS Serv
 Sandbox tool and see what using our CDS Services could look like from the prospective of the clinician using an EHR.
 
 If you haven't already, you can start up your localhost server by navigating inside the project directory from a command prompt 
-or terminal. Then, you can type the command `npm run start-server` to start the Express application and host the services over port 3000.
+or terminal. Then, you can [run the project](https://github.com/cerner/cds-services-tutorial/wiki#running-the-project) by type the command `npm run start-server` _(Node.js)_ or `docker-compose up --build` _(Docker)_ to start the Express application and host the services over port 3000.
 
 Once these services are up and running, you can navigate to the following URL:
 > [http://sandbox.cds-hooks.org](http://sandbox.cds-hooks.org)
