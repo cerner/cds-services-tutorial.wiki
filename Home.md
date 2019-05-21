@@ -92,7 +92,8 @@ following steps:
    - Once you're at the location in your file system, type the following command to clone the local copy of the repository to your machine:
         > `git clone https://github.com/cerner/cds-services-tutorial.git`
    - Navigate inside the local `cds-service-tutorial` repository folder on your command prompt or terminal
-3. Running the project
+
+## Running the project
    - Node.js
       - Once you're inside the project directory, type the command `npm install` to install all dependencies for the project.
       - If the above steps have all been done successfully, you can run the project by typing the command `npm run start-server`.
@@ -104,6 +105,7 @@ This will start the express application, which will be hosted locally for you, a
 ```html
 http://localhost:3000
 ```
+
 ## Docker Cleanup
 
 - The container can be stopped by breaking with Ctrl-C.
