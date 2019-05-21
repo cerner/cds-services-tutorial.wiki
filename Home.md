@@ -48,10 +48,24 @@ hook respectively through a server-side application. We will test these services
 The following are necessary to work with this tutorial application:
 - [Git](https://git-scm.com/downloads) installed on your machine
 - A [Github](https://github.com/) account created
-- [Node.js](https://nodejs.org/en/download/current/) (min. v 8.4.0) installed on machine
-  - To make sure it's ready to use, open your command prompt or terminal console and type the command `node -v` which should respond with the Node.js version installed on the machine
+- Either a Node.js **or** Docker environment installed and available, per the sections below
 
-If you are having some trouble with installing/updating Node.js, see the [FAQ](Frequently-Asked-Questions).
+## Node.js 
+
+This option works well if you have a recent Node.js installation or want to use Node.js tooling directly in the tutorial.
+
+- [Node.js](https://nodejs.org/en/download/current/) (min. v8.4.0) installed on machine
+  - To make sure it's ready to use, open your command prompt or terminal console and type the command `node -v` which should respond with the Node.js version installed on the machine
+  - If you are having some trouble with installing/updating Node.js, see the [FAQ](Frequently-Asked-Questions).
+
+## Docker
+
+This option works well if you have an older (or non-existent) Node.js installation and/or want to use an ephemeral container environment to run the tutorial.
+
+- Follow Docker's [installation guide](https://docs.docker.com/install/) for your OS.
+  - Verify command line availability by running `docker -v`
+- Follow Docker Compose's [installation guide](https://docs.docker.com/compose/install/) for your OS if it wasn't already installed as part of the previous step. 
+  - Verify command line availability by running `docker-compose -v`
 
 # Project Overview
 
@@ -78,14 +92,22 @@ following steps:
    - Once you're at the location in your file system, type the following command to clone the local copy of the repository to your machine:
         > `git clone https://github.com/cerner/cds-services-tutorial.git`
    - Navigate inside the local `cds-service-tutorial` repository folder on your command prompt or terminal
-3. Once you're inside the project directory, type the command `npm install` to install all dependencies for the project
+3. Running the project
+   - Node.js
+      - Once you're inside the project directory, type the command `npm install` to install all dependencies for the project.
+      - If the above steps have all been done successfully, you can run the project by typing the command `npm run start-server`.
+   - Docker
+      - Once you're inside the project directory, type the command `docker-compose up --build` to build the image and start the container.
 
-If the above steps have all been done successfully, you can run the project by typing the command `npm run start-server`. This will
-start the express application, which will be hosted locally for you, and can be accessible at:
+This will start the express application, which will be hosted locally for you, and can be accessible at:
 
 ```html
 http://localhost:3000
 ```
+## Docker Cleanup
+
+- The container can be stopped by breaking with Ctrl-C.
+- To remove the container and image from your machine, type the command `docker-compose down --rmi all`.
 
 # How it Works
 
