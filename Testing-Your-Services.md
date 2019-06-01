@@ -29,8 +29,8 @@ Congrats! You've now integrated your own CDS services into a mock EHR system tha
 ## Rx View
 
 Try clicking on the `Rx View` toggle on the header to switch to the med prescribe view.
-You'll see that there are no cards appearing at first. Recall that the `medication-prescribe` hook only gets invoked on a provider authoring a 
-medication. So let's try and do that. 
+You'll see that there are no cards appearing at first. Recall that the `order-select` hook only gets invoked on a provider selecting an 
+order. So let's try and do that. 
 
 Under the Medication field, type "Tylenol", and choose the first option. Then under the sub-categories, choose the first option, "Acetaminophen 80 MG [Tylenol]". Finally, click the remaining option, "Acetaminophen 80 MG Chewable Tablet [Tylenol]".
 
@@ -42,7 +42,7 @@ recommended to be styled as buttons, so you'll see the button that says "Switch 
 the suggestion and change the medication accordingly. 
 
 Since the EHR is prescribing a medicine again, the CDS Services will be invoked, and this time, our service will see that the appropriate Aspirin is being 
-prescribed, so we send our basic textual card affirming the medication choice.
+selected, so we send our basic textual card affirming the medication choice.
 
 ## Notes about Sandbox
 
