@@ -43,16 +43,16 @@ For more on Prefetch, [see here](http://cds-hooks.org/specification/1.0/#providi
 Let's look at another service we want to define in our discovery endpoint.
 
 ```javascript
-const medicationPrescribeExample = {
-  hook: 'medication-prescribe',
-  id: 'medication-prescribe-example',
-  title: 'Example medication-prescribe CDS Service',
+const orderSelectExample = {
+  hook: 'order-select',
+  id: 'order-select-example',
+  title: 'Example order-select CDS Service',
   description: 'Suggests prescribing Aspirin 81 MG Oral Tablets',
 };
 ```
 
-In this variable, we define a service that gets invoked on the `medication-prescribe` hook. Note that there is no prefetch needed in this case.
-We will see later how we get context from the EHR about what medication is being prescribed.
+In this variable, we define a service that gets invoked on the `order-select` hook. Note that there is no prefetch needed in this case.
+We will see later how we get context from the EHR about what order is being selected.
 
 Now all we need is to put these variables in a `services` array encompassed in an object so that when we send this metadata back to the EHR calling the discovery 
 endpoint, the EHR knows the proper way to parse the response, according to the CDS Hooks spec. Additionally, we send this response back in JSON, so we can 
@@ -60,7 +60,7 @@ use the native JavaScript `JSON.stringify` method to format the response as JSON
 
 ```javascript
 const discoveryEndpointServices = {
-  services: [ patientViewExample, medicationPrescribeExample ]
+  services: [ patientViewExample, orderSelectExample ]
 };
 response.send(JSON.stringify(discoveryEndpointServices, null, 2));
 ```
