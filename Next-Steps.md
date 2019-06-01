@@ -9,6 +9,7 @@ you have all the data you need to proceed. Otherwise, your service should gracef
 3. **Contribute and learn from the CDS Hooks community**. CDS Hooks is a specification that is always being added to and improved upon. Check out the
 links below to see discussions and contribute or ask questions.
    - [Concerns and Issues](https://github.com/cds-hooks/docs/issues)
+   - [#cds hooks Zulip Stream](https://chat.fhir.org/#narrow/stream/179159-cds-hooks)
    - [Google group](//groups.google.com/forum/#!forum/cds-hooks)
 
 
