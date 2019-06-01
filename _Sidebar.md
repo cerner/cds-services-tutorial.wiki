@@ -8,7 +8,7 @@
 
 4. [[Patient View Service]]
 
-5. [[Medication Prescribe Service]]
+5. [[Order Select Service]]
 
 # Try it Out
 6. [[Testing Your Services]]
