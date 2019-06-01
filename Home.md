@@ -23,7 +23,7 @@ add/remove/update FHIR resources (mostly pertaining to the patient), or even lin
 
 `patient-view` - A spec-defined hook where the clinician opens a patient's chart in the EHR
 
-`medication-prescribe` - A spec-defined hook where a clinician authors a new prescription
+`order-select` - A spec-defined hook where a clinician selects one or more orders to place for a patient
 
 `sandbox` - The CDS Hooks Sandbox web application that acts as a mock EHR. With this tool, you can simulate opening a patient's chart and prescribing
 a medication with a patient in context. Additionally, you can configure your own CDS Services to test functionality as if being invoked
@@ -31,17 +31,17 @@ by a real EHR system. You can reach the sandbox at [http://sandbox.cds-hooks.org
 
 # Goal
 
-Our goal of this tutorial is to set up two services that respond to the `patient-view` and `medication-prescribe`
+Our goal of this tutorial is to set up two services that respond to the `patient-view` and `order-select`
 hook respectively through a server-side application. We will test these services using the CDS Hooks Sandbox. Let's define the scenarios for each service, and what our services should do.
 
 `patient-view-example`: Invoked by the `patient-view` hook, this service should simply prefetch the Patient FHIR resource for the patient in context of the EHR and
  display a message on a card with the patient's first and last name. Additionally, this service will add a link on the card
  with the URL to the CDS Hooks spec.
  
-`medication-prescribe-example`: Invoked by the `medication-prescribe` hook, this service should read the FHIR context the EHR provides (medication being prescribed), 
- and display a suggestion (button) to switch the medication to Aspirin 81 MG Oral Tablet. If the medication prescribed is
+`order-select-example`: Invoked by the `order-select` hook, this service should read the FHIR context the EHR provides (order being selected), 
+ and display a suggestion (button) to switch a medication to Aspirin 81 MG Oral Tablet. If the order selected is
  that specific Aspirin we want to suggest, or the provider has "clicked" on the suggestion already, the service will provide a message on a card
- confirming their medication choice.
+ confirming their order choice.
 
 # Prerequisites
 
