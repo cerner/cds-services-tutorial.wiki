@@ -1,28 +1,30 @@
-> Goal: To display a card containing a suggestion to switch the medication prescription to Aspirin 81 MG Oral Tablets through text and the suggestions field. If
-the medication being prescribed is our recommended prescription, then affirm the clincian's choice via text.
+> Goal: To display a card containing a suggestion to switch the selected medication order to Aspirin 81 MG Oral Tablets through text and the suggestions field. If
+the medication selected is our recommended prescription, then affirm the clincian's choice via text.
 
 See documentation on the EHR calling a CDS Service: [http://cds-hooks.org/specification/1.0/#calling-a-cds-service](http://cds-hooks.org/specification/1.0/#calling-a-cds-service)
 
 See documentation on the CDS Service response: [http://cds-hooks.org/specification/1.0/#cds-service-response](http://cds-hooks.org/specification/1.0/#cds-service-response)
 
-As we defined in our discovery endpoint, we have a CDS Service set up to listen for the `medication-prescribe` hook to be invoked. Once this hook
-is invoked, the EHR may decide to call upon our `medication-prescribe-example` CDS Service to provide support. Similar to the `patient-view-example` service,
+As we defined in our discovery endpoint, we have a CDS Service set up to listen for the `order-select` hook to be invoked. Once this hook
+is invoked, the EHR may decide to call upon our `order-select-example` CDS Service to provide support. Similar to the `patient-view-example` service,
 this service should also be invoked via a `POST` HTTP request with a request body containing context for the service call. And as you may have noticed in the discovery endpoint,
-the `medication-prescribe-example` service does not request a prefetch from the EHR. Instead, this service will rely just on the `context` property
-in the request body that may contain a FHIR resource for the medication being prescribed.
+the `order-select-example` service does not request a prefetch from the EHR. Instead, this service will rely just on the `context` property
+in the request body that may contain a FHIR resource for the order selected.
 
 An example request body might look similar to this format:
 
 ```javascript
 {
   "hookInstance" : "abc234",
+  "hook" : "order-select",
   "fhirServer" : "https://sb-fhir-dstu2.smarthealthit.org/api/smartdstu2/open",
-  "hook" : "medication-prescribe",
-  "redirect" : "http://hooks2.smarthealthit.org/service-done.html",
-  "user" : "Practitioner/example",
   "context": {
     "patientId": "SMART-1288992",
-    "medications": {
+    "user" : "Practitioner/example",
+    "selections": [
+      "MedicationOrder/order-123"
+    ],
+    "draftOrders": {
       "resourceType": "Bundle",
       "entry": [
         {
@@ -52,36 +54,38 @@ An example request body might look similar to this format:
 }
 ```
 
-In the example request body above, notice that the context of the medication being prescribed by the clinician is in the `context` property in the form of a FHIR bundle with an entry array of the single medication prescribed, inside the `medications` property.
+In the example request body above, notice that the context of the medication selected by the clinician is in two places within the `context` property.  First, the `selections` property contains the reference for the selected order and second, the `draftOrders` property takes the form of a FHIR bundle with an entry array of the single medication selected, but in a real-world scenario could potentially contain other orders previously selected.  
 Once we have this FHIR resource, we can parse it to check if the clinician is prescribing our suggested medication. But
 first, let's define our route to this CDS Service.
 
 ```javascript
-app.post('/cds-services/medication-prescribe-example', (request, response) => {
+app.post('/cds-services/order-select-example', (request, response) => {
   ...
 });
 ```
 
-Again, we define in our application a `POST` route to the `medication-prescribe-example` CDS Service endpoint. And we will use the `request` object
+Again, we define in our application a `POST` route to the `order-select-example` CDS Service endpoint. And we will use the `request` object
 to parse the body of incoming `POST` requests. Now let's look at the logic to return our cards inside that function block.
 
 ```javascript
-const context = request.body.context.medications.entry[0].resource;
+const draftOrder = request.body.context.draftOrders.entry[0].resource;
+const selections = request.body.context.selections;
 
-if (context.medicationCodeableConcept) {
-  const responseCard = createMedicationResponseCard(context);
+if (['MedicationRequest', 'MedicationOrder'].includes(draftOrder.resourceType) && selections.includes(`${draftOrder.resourceType}/${draftOrder.id}`)
+  && draftOrder.medicationCodeableConcept) {
+  const responseCard = createMedicationResponseCard(draftOrder);
   response.send(JSON.stringify(responseCard, null, 2));
 }
 response.status(200);
 ```
 
 Above, we should immediately check for the `context` property in the request body, similar to how we checked the `prefetch` property on our `patient-view-example` service.
-Once we store that information in a variable, we should check to see if a medication is even being prescribed in the first place. 
+Once we store that information in some variables, we should check to see if a medication is even being selected in the first place. 
 
-Note that the EHR could invoke the CDS Service at any given time, and we want to make sure our response for returning a card is appropriate only when a medication is being placed.
-If a medication is not being placed, our service should simply return a HTTP `200` status code without any response body. 
+Note that the EHR could invoke the CDS Service at any given time, and we want to make sure our response for returning a card is appropriate only when a medication is selected.
+If a medication is not selected, our service should simply return a HTTP `200` status code without any response body. 
 
-If a medication is being placed, by checking for the presence of a `medicationCodeableConcept` property in the `MedicationOrder` resource, 
+If a medication is selected, by checking for the presence of a `medicationCodeableConcept` property in the `MedicationOrder` resource, 
 then we can start to create a card response in JSON format like we have been doing. Let's dig in and see how we create that card in the 
 `createMedicationResponseCard` function.
 
