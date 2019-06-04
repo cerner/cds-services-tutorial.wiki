@@ -94,6 +94,9 @@ following steps:
    - Navigate inside the local `cds-service-tutorial` repository folder on your command prompt or terminal
 
 ## Running the project
+
+Depending on your tool choice, use one of the following methods to start the project:
+
    - Node.js
       - Once you're inside the project directory, type the command `npm install` to install all dependencies for the project.
       - If the above steps have all been done successfully, you can run the project by typing the command `npm run start-server`.
