@@ -46,16 +46,24 @@ selected, so we send our basic textual card affirming the medication choice.
 
 ## Notes about Sandbox
 
+### Designing Card Look and Feel
+
 One thing to consider is that the EHR (or sandbox) will determine how to render card responses from CDS Services. If a CDS Service developer wants to
 test out how a card could look from a service response, they can click on "Card Demo" with the pencil icon in the header. Here, they can edit/insert their
 own service responses to test a single card and see how it renders in the Sandbox. 
+
+### Inspecting CDS Service Requests/Response
 
 Another functionality to note is the CDS Developer Panel on the right side of the page; you can select a specific service from the dropdown of services configured for the current hook. Once you select a service,
 you can toggle the request and response panels to see what goes in the `POST` body request to the CDS Service, and what the body of the response from the CDS Service
 looks like. You can use this to verify the JSON your CDS Service sends back to the EHR (or sandbox) is what you expect.
 
+### Configuring CDS Services
+
 Another thing to note is that you can configure the CDS Service definitions by clicking on the dropdown gear/settings button on the header, then clicking 
 "Configure CDS Services" with the gear icon. A modal should appear with all the CDS Services configured for this sandbox. You can disable select services and delete them from the sandbox as needed.
+
+### Managing Your Configuration
 
 Lastly, CDS Services (among other Sandbox properties) are stored on local storage once added to the sandbox, so if you reload the page, the services should still remain configured. You can click the gear/settings icon and click "Reset Configuration" to remove all newly added CDS Services from the sandbox (and saved Sandbox configuration), and they will be deleted off the local storage.
 
