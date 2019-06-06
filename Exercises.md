@@ -4,6 +4,28 @@ Services, you can try a few different exercises to either edit or add CDS Servic
 Note: While your localhost server is still running, any changes made to the Express app will update the server automatically,
 so you don't need to restart the server every time you want to update the Express application.
 
+## Exercise - Playing with CORS
+
+We’ll start with a few introductory steps to observe the effects of changing CORS configuration, review the endpoints we have so far, and touch on browser console debugging.
+
+Use your browser’s JavaScript console to view the calls being made from the public sandbox. (E.g. info for [Chrome](https://developers.google.com/web/tools/chrome-devtools/javascript/) or [Firefox](https://developer.mozilla.org/en-US/docs/Tools/Web_Console/Opening_the_Web_Console))
+
+### Step 1 - Allowed Methods
+
+1. Turn off access to `GET` as an allowed method
+   * Refresh the sandbox to rediscover your endpoints.  What happens?  What’s in the browser console?
+   * Can you still access the discovery endpoint using `curl` or `Postman`?
+
+2. Restore access to `GET` and turn off access to `POST`
+   * Refresh the sandbox to rediscover your endpoints
+   * What happens when you load the Patient View tab?  What’s in the console?
+
+3. Clean things up by restoring access to the original three http methods.
+
+### Step 2 - Allowed Origins
+
+Update the CORS configuration to limit browser calls to the public sandbox origin and verify successful discovery and hook invocation.  Refer back to the resources listed on [[Cross Origin Resource Sharing (CORS)]] if you need to confirm syntax.
+
 ## Exercise - Customizing a Card with Prefetch Data
 
 Include the birth date in the `patient-view-example` CDS Service response in the `detail` attribute of the `card`. See it render on the 
