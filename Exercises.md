@@ -33,6 +33,17 @@ CDS Hooks Sandbox.
 
 Hint: See how the `detail` attribute is included in a card [here](http://cds-hooks.org/specification/1.0/#cds-service-response)
 
+## Exercise - Returning an App Link Card
+
+Add a SMART app link to the response of either CDS Service we have already created. You can add your own SMART app launch URL if you have one,
+or you can use this launch URL for the Cerner [SMART on FHIR Tutorial App](https://github.com/cerner/smart-on-fhir-tutorial):
+
+> [http://engineering.cerner.com/smart-on-fhir-tutorial/example-smart-app/launch.html](http://engineering.cerner.com/smart-on-fhir-tutorial/example-smart-app/launch.html)
+
+See the [CDS Service Response](http://cds-hooks.org/specification/1.0/#cds-service-response) section of the CDS Hooks documentation for a refresher on how to add links to cards.
+
+Once you have modified the service response to include the SMART app links, try launching it in the sandbox.
+
 ## Exercise - Create a New Service that Queries for Needed Data
 
 **Goal:** Create another CDS Service in `index.js` for the `patient-view` hook that only returns a card with a `warning` indicator if the patient has a condition of
@@ -56,15 +67,6 @@ Use a library (e.g. [axios](https://github.com/axios/axios)) to identify whether
 
 For testing, you can query for another patient without hypertension to verify that your logic discovers the condition successfully.
 
-## Exercise - Returning an App Link Card
 
-Add a SMART app link to the response of either CDS Service we have already created. You can add your own SMART app launch URL if you have one,
-or you can use this launch URL for the Cerner [SMART on FHIR Tutorial App](https://github.com/cerner/smart-on-fhir-tutorial).
-
-> [http://engineering.cerner.com/smart-on-fhir-tutorial/example-smart-app/launch.html](http://engineering.cerner.com/smart-on-fhir-tutorial/example-smart-app/launch.html)
-
-See the [CDS Service Response](http://cds-hooks.org/specification/1.0/#cds-service-response) section of the CDS Hooks documentation for a refresher on how to add links to cards.
-
-Once you have modified the service response to include the SMART app links, try launching it in the sandbox.
 
 Next step: [Next Steps](Next-Steps)
