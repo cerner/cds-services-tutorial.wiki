@@ -35,4 +35,4 @@ When you are building your CDS Service for production, you'll want to carefully 
 - [Enable CORS](https://enable-cors.org/)
 - [Mozilla's CORS documentation](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS)
 
-Next step: [Discovery Endpoint](Discovery-Endpoint)
+Next step: [Trusting CDS Clients](Trusting-CDS-Clients)
