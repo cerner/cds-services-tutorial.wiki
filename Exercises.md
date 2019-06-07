@@ -76,14 +76,14 @@ The goal of this exercise is to validate the Authorization header provided in a 
 To better understand token format and the steps required to validate, the first step will be to perform manual verification steps.
 
 1. Capture an example token being sent to your server during a hook invocation
-2. Navigate to (jwt.io)[https://jwt.io/] and paste the token in the Encoded section of the Debugger
+2. Navigate to [jwt.io](https://jwt.io/) and paste the token in the Encoded section of the Debugger
    * In the Decoded section on the right hand side, note the 3 portions: Header, Payload, and Verify Signature
 3. Obtain the `jku` from the Header and open that in a new browser tab to view the JSON Web Key (`JWK`) Set.
    * While the public sandbox may only have one key, note the match between the `kid` in the JWT header and the `kid` in the key set. This lets you know that's the correct key to use for signature verification.
    * Copy the *single key* (not the whole keys array) to your clipboard.
 4. Navigate back to jwt.io and paste the key into the Public Key portion of the Verify Signature section.  You should see `Signature Verified` underneath the text input where you entered the token.
    * Note that you can also verify the JWT by providing the public key in PEM format.  Some token validation libraries require this, as well, so you may need to convert from JWK to PEM when you perform validation in your code.
-5. Now that we've verified the signature, take a moment to inspect the token payload and compare with what the (specification outlines around token format)[https://cds-hooks.org/specification/1.0/#trusting-cds-clients].
+5. Now that we've verified the signature, take a moment to inspect the token payload and compare with what the [specification outlines around token format](https://cds-hooks.org/specification/1.0/#trusting-cds-clients).
    * Is the token issuer who you expect?  Does the audience match your server endpoint?  Are the issued-at-time and expiration times appropriate?
 
 ### (Advanced) Step 2 - Token Validation Using Known Public Key
