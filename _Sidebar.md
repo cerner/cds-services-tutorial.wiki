@@ -4,18 +4,20 @@
 # Walkthrough
 2. [[Cross Origin Resource Sharing (CORS)]]
 
-3. [[Discovery Endpoint]]
+3. [[Trusting CDS Clients]]
 
-4. [[Patient View Service]]
+4. [[Discovery Endpoint]]
 
-5. [[Order Select Service]]
+5. [[Patient View Service]]
+
+6. [[Order Select Service]]
 
 # Try it Out
-6. [[Testing Your Services]]
+7. [[Testing Your Services]]
 
-7. [[Exercises]]
+8. [[Exercises]]
 
-8. [[Next Steps]]
+9. [[Next Steps]]
 
 # FAQ
-9. [[Frequently Asked Questions]]
+10. [[Frequently Asked Questions]]
