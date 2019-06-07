@@ -61,12 +61,43 @@ Capture the FHIR endpoint and default patient provided in the request and use a 
 
 Hint: Use the `Condition` FHIR resource to grab conditions of the patient. Make sure to check that the `system` property in the `code` part of the Condition resource has the value of `http://snomed.info/sct`.
 
-### Step 3 - Return Card for Only Patients With Hypertension
+### (Advanced) Step 3 - Return Card for Only Patients With Hypertension
 
 Use a library (e.g. [axios](https://github.com/axios/axios)) to identify whether the patient in context has hypertension and only return the card if this holds true.
 
 For testing, you can query for another patient without hypertension to verify that your logic discovers the condition successfully.
 
+## Exercise - Authorization
 
+The goal of this exercise is to validate the Authorization header provided in a request and limit access to only trusted CDS Clients.
+
+### Step 1 - Manual Token Validation
+
+To better understand token format and the steps required to validate, the first step will be to perform manual verification steps.
+
+1. Capture an example token being sent to your server during a hook invocation
+2. Navigate to (jwt.io)[https://jwt.io/] and paste the token in the Encoded section of the Debugger
+   * In the Decoded section on the right hand side, note the 3 portions: Header, Payload, and Verify Signature
+3. Obtain the `jku` from the Header and open that in a new browser tab to view the JSON Web Key (`JWK`) Set.
+   * While the public sandbox may only have one key, note the match between the `kid` in the JWT header and the `kid` in the key set. This lets you know that's the correct key to use for signature verification.
+   * Copy the *single key* (not the whole keys array) to your clipboard.
+4. Navigate back to jwt.io and paste the key into the Public Key portion of the Verify Signature section.  You should see `Signature Verified` underneath the text input where you entered the token.
+   * Note that you can also verify the JWT by providing the public key in PEM format.  Some token validation libraries require this, as well, so you may need to convert from JWK to PEM when you perform validation in your code.
+5. Now that we've verified the signature, take a moment to inspect the token payload and compare with what the (specification outlines around token format)[https://cds-hooks.org/specification/1.0/#trusting-cds-clients].
+   * Is the token issuer who you expect?  Does the audience match your server endpoint?  Are the issued-at-time and expiration times appropriate?
+
+### (Advanced) Step 2 - Token Validation Using Known Public Key
+
+Now, let's start building out code to accomplish token validation
+
+1. Start requiring consumers to supply a token by commenting out the code to default a token.
+2. Store the known public key in a variable so we can use it to verify incoming tokens.
+3. Use [jwt.io's list of libraries](https://jwt.io/#libraries-io) to identify a library to use.  Use `Filter By` to limit to JavaScript or node.js.
+   * Pay attention to how the library expects the public key to be provided.  You may need to convert to pem format or use another class to process the key first.
+   * Most libraries can help with validating the JWT payload in addition to the signature, so avail yourself of that functionality.
+
+### (Advanced) Step 3 - Dynamic Public Key Discovery
+
+TODO
 
 Next step: [Next Steps](Next-Steps)
