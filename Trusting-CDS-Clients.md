@@ -33,7 +33,7 @@ If the call has made it this far, we know it contains a token prefixed with `Bea
 
 ```
 const token = authorizationHeader.replace('Bearer ', '');
-const aud = `${request.protocol}://${serviceHost}/${request.originalUrl}`;
+const aud = `${request.protocol}://${serviceHost}${request.originalUrl}`;
 
 const isValid = true; // Verify token validity per https://cds-hooks.org/specification/1.0/#trusting-cds-client
 
