@@ -98,6 +98,10 @@ Now, let's start building out code to accomplish token validation
 
 ### (Advanced) Step 3 - Dynamic Public Key Discovery
 
-TODO
+In this step, we want to move away from hardcoding a single public key and be able to be dynamic with our approach, allowing support for additional CDS Clients and realizing that they will be rotating their public keys.
+
+* Prior to JWT signature verification, use the JWT library to decode the token.  Retrieve the JWK set.
+* Use the `kid` in the JWT header to identify the matching public key.
+* Use the mechanisms in your chosen library to verify the JWT signature using that key.
 
 Next step: [Next Steps](Next-Steps)
