@@ -3,7 +3,7 @@ know how to test them with the CDS Hooks Sandbox app. That is the bulk of the jo
 you can try and look at additional considerations.
 
 1. **Find a place to host your services**. If you want a quick and free place that will host your services, check out [Heroku](https://heroku.com).
-2. **Handle error codes**. Always validate an incoming request for malformed request bodies, invalid JSON, etc.
+2. **Validate requests**. Always validate an incoming request for malformed request bodies, invalid JSON, etc.
 3. **Handle unexpected situations**. Your service may not always get the data it needs to execute decision support. So make sure you check if
 you have all the data you need to proceed. Otherwise, your service should gracefully return a response to the EHR.
 4. **Follow documented [best practices](https://cds-hooks.org/best-practices/#cds-services)**.  The specification includes documentation on several best practices for CDS Services, particularly related to security.  Ensure you are familiar with these and have a plan to implement them.
