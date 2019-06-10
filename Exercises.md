@@ -63,7 +63,7 @@ Hint: Use the `Condition` FHIR resource to grab conditions of the patient. Make 
 
 ### (Advanced) Step 3 - Return Card for Only Patients With Hypertension
 
-Use a library (e.g. [axios](https://github.com/axios/axios)) to identify whether the patient in context has hypertension and only return the card if this holds true.
+Use a library (e.g. [fhir.js](https://github.com/FHIR/fhir.js), [axios](https://github.com/axios/axios)) to identify whether the patient in context has hypertension and only return the card if this holds true.
 
 For testing, you can query for another patient without hypertension to verify that your logic discovers the condition successfully.
 
