@@ -6,32 +6,26 @@ Services, you can try a few different exercises to either edit or add CDS Servic
 Note: While your localhost server is still running, any changes made to the Express app will update the server automatically,
 so you don't need to restart the server every time you want to update the Express application.
 
-## Exercise - Playing with CORS
+## Exercise - Browser Debugging and CORS
 
-We’ll start with a few introductory steps to observe the effects of changing CORS configuration, review the endpoints we have so far, and touch on browser console debugging.
+We’ll start with a few introductory steps to observe the effects of changing CORS configuration and touch on browser console debugging.
 
-Use your browser’s JavaScript console to view the calls being made from the public sandbox. (E.g. info for [Chrome](https://developers.google.com/web/tools/chrome-devtools/javascript/) or [Firefox](https://developer.mozilla.org/en-US/docs/Tools/Web_Console/Opening_the_Web_Console))
+Use your browser’s JavaScript console to view any issues the public sandbox might have calling your services. (E.g. info for [Chrome](https://developers.google.com/web/tools/chrome-devtools/javascript/) or [Firefox](https://developer.mozilla.org/en-US/docs/Tools/Web_Console/Opening_the_Web_Console))
 
-### Step 1 - Allowed Methods
+### Allowed Origins
 
-1. Turn off access to `GET` as an allowed method
-   * Refresh the sandbox to rediscover your endpoints.  What happens?  What’s in the browser console?
-   * Can you still access the discovery endpoint using `curl` or `Postman`?
+1. Update the CORS configuration to limit browser calls to https://www.google.com
+   * Refresh the sandbox browser tab.  What happens?  What’s in the browser console?
+   * Can you still access the discovery endpoint directly? (e.g. in a separate tab, `curl`, or `Postman`)?
 
-2. Restore access to `GET` and turn off access to `POST`
-   * Refresh the sandbox to rediscover your endpoints
-   * What happens when you load the Patient View tab?  What’s in the console?
+2. Update the CORS configuration to allow access from the sandbox origin.
+   * Refresh the sandbox browser tab to verify your service's card is returned again
 
-3. Clean things up by restoring access to the original three http methods.
-
-### Step 2 - Allowed Origins
-
-Update the CORS configuration to limit browser calls to the public sandbox origin and verify successful discovery and hook invocation.  Refer back to the resources listed on [[Cross Origin Resource Sharing (CORS)]] if you need to confirm syntax.
+Refer back to the resources listed on [[Cross Origin Resource Sharing (CORS)]] if you need to confirm syntax.
 
 ## Exercise - Customizing a Card with Prefetch Data
 
-Include the birth date in the `patient-view-example` CDS Service response in the `detail` attribute of the `card`. See it render on the 
-CDS Hooks Sandbox.
+Include the birth date in the `patient-view-example` CDS Service response in the `detail` attribute of the `card`. See it render on the CDS Hooks Sandbox.
 
 Hint: See how the `detail` attribute is included in a card [here](http://cds-hooks.org/specification/1.0/#cds-service-response)
 
