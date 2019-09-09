@@ -20,24 +20,22 @@ decision support. An example request body might look similar to this:
   },
   "prefetch" : {
     "requestedPatient" : {
-      "resource" : {
-        "resourceType" : "Patient",
-        "id" : "Patient-1",
-        "name": [ 
-          {
-            "text": "Adams, John",
-            "family": [
-              "Adams"
-            ], 
-            "given": [
-              "John"
-            ],
-            "use": "official"
-          }
-        ],
-        "birthDate" : "1925-12-23",
-        // {...snipped for brevity...}
-      }
+      "resourceType" : "Patient",
+      "id" : "Patient-1",
+      "name": [ 
+        {
+          "text": "Adams, John",
+          "family": [
+            "Adams"
+          ], 
+          "given": [
+            "John"
+          ],
+          "use": "official"
+        }
+      ],
+      "birthDate" : "1925-12-23",
+      // {...snipped for brevity...}
     }
   }
 }
