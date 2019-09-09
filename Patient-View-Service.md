@@ -56,7 +56,7 @@ Here, we define the method that allows `POST` HTTP requests to our `/cds-service
 
 ```javascript
 // This is where we construct the body of the service response
-const patientResource = request.body.prefetch.requestedPatient.resource;
+const patientResource = request.body.prefetch.requestedPatient;
 const patientViewCard = {
     cards: [
       {
