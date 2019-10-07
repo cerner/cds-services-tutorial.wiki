@@ -1,7 +1,7 @@
 Now that we know how to setup CDS Services in the discovery endpoint, and have seen how to add `POST` routes to our own CDS
 Services, you can try a few different exercises to either edit or add CDS Services.
 
-**Helpful reference:** [CDS Hooks Cheat Sheet](https://www.devdays.com/wp-content/uploads/2019/05/CHEAT_SHEET_CDS_HOOKS__MAY_2019_v1.pdf)
+**Helpful reference:** [CDS Hooks Cheat Sheet](https://cds-hooks.org/cheat-sheet/Cheat%20Sheet%20-%20Sept%202019.pdf)
 
 Note: While your localhost server is still running, any changes made to the Express app will update the server automatically,
 so you don't need to restart the server every time you want to update the Express application.
