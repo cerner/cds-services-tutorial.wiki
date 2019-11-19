@@ -26,7 +26,7 @@ const patientViewExample = {
   hook: 'patient-view',
   id: 'patient-view-example',
   title: 'Example patient-view CDS Service',
-  description: 'Displays the name and gender of the patient',
+  description: 'Displays the name of the patient',
   prefetch: {
     requestedPatient: 'Patient/{{context.patientId}}'
   }
