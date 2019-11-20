@@ -6,7 +6,7 @@ Services, you can try a few different exercises to either edit or add CDS Servic
 Note: While your localhost server is still running, any changes made to the Express app will update the server automatically,
 so you don't need to restart the server every time you want to update the Express application.
 
-## Exercise - Browser Debugging and CORS
+## Warm-up Exercise - Browser Debugging and CORS
 
 We’ll start with a few introductory steps to observe the effects of changing CORS configuration and touch on browser console debugging.
 
