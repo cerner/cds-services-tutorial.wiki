@@ -27,7 +27,7 @@ Refer back to the resources listed on [[Cross Origin Resource Sharing (CORS)]] i
 
 Include the birth date in the `patient-view-example` CDS Service response in the `detail` attribute of the `card`. See it render on the CDS Hooks Sandbox.
 
-Hint: See how the `detail` attribute is included in a card [here](http://cds-hooks.org/specification/1.0/#cds-service-response)
+Hint: See how the `detail` attribute is included in a card [here](https://cds-hooks.org/specification/current/#cds-service-response)
 
 ## Exercise - Returning an App Link Card
 
@@ -36,7 +36,7 @@ or you can use this launch URL for the Cerner [SMART on FHIR Tutorial App](https
 
 > [http://engineering.cerner.com/smart-on-fhir-tutorial/example-smart-app/launch.html](http://engineering.cerner.com/smart-on-fhir-tutorial/example-smart-app/launch.html)
 
-See the [CDS Service Response](http://cds-hooks.org/specification/1.0/#cds-service-response) section of the CDS Hooks documentation for a refresher on how to add links to cards.
+See the [CDS Service Response](https://cds-hooks.org/specification/current/#cds-service-response) section of the CDS Hooks documentation for a refresher on how to add links to cards.
 
 Once you have modified the service response to include the SMART app links, try launching it in the sandbox.
 
@@ -79,7 +79,7 @@ To better understand token format and the steps required to validate, the first 
    * Copy the *single key* (not the whole keys array) to your clipboard.
 4. Navigate back to jwt.io and paste the key into the Public Key portion of the Verify Signature section.  You should see `Signature Verified` underneath the text input where you entered the token.
    * Note that you can also verify the JWT by providing the public key in PEM format.  Some token validation libraries require this, as well, so you may need to convert from JWK to PEM when you perform validation in your code.
-5. Now that we've verified the signature, take a moment to inspect the token payload and compare with what the [specification outlines around token format](https://cds-hooks.org/specification/1.0/#trusting-cds-clients).
+5. Now that we've verified the signature, take a moment to inspect the token payload and compare with what the [specification outlines around token format](https://cds-hooks.org/specification/current/#trusting-cds-clients).
    * Is the token issuer who you expect?  Does the audience match your server endpoint?  Are the issued-at-time and expiration times appropriate?
 
 ### (Advanced) Step 2 - Token Validation Using Known Public Key
