@@ -35,7 +35,7 @@ If the call has made it this far, we know it contains a token prefixed with `Bea
 const token = authorizationHeader.replace('Bearer ', '');
 const aud = `${request.protocol}://${serviceHost}${request.originalUrl}`;
 
-const isValid = true; // Verify token validity per https://cds-hooks.org/specification/1.0/#trusting-cds-client
+const isValid = true; // Verify token validity per https://cds-hooks.org/specification/current/#trusting-cds-client
 
 if (!isValid) {
   response.set('WWW-Authenticate', `Bearer realm="${serviceHost}", error="invalid_token", error_description="The token is invalid."`)
@@ -49,7 +49,7 @@ When you are building your CDS Service for production, you'll want to carefully 
 
 Read up on the following resources for additional information:
 
-- [Trusting CDS Clients](https://cds-hooks.org/specification/1.0/#trusting-cds-clients)
+- [Trusting CDS Clients](https://cds-hooks.org/specification/current/#trusting-cds-clients)
 - [Best Practices for CDS Services](https://cds-hooks.org/best-practices/#cds-services)
 
 
