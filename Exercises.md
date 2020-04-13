@@ -27,7 +27,7 @@ Refer back to the resources listed on [[Cross Origin Resource Sharing (CORS)]] i
 
 Include the birth date in the `patient-view-example` CDS Service response in the `detail` attribute of the `card`. See it render on the CDS Hooks Sandbox.
 
-Hint: See how the `detail` attribute is included in a card [here](https://cds-hooks.org/specification/current/#cds-service-response)
+Hint: See how the `detail` attribute is included in a card [here](https://cds-hooks.org/specification/current/#card-attributes)
 
 ## Exercise - Returning an App Link Card
 
